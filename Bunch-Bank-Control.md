@@ -12,11 +12,11 @@ The Sources section of this screen allows individual control over each of five p
 
 | Name | Control | Description | 
 |  --- |  --- |  --- | 
-| FIR | [Bunch by Bunch FIR](../Bunch-by-Bunch-FIR) | Bunch by bunch FIR output. Select this for normal feedback on this bunch. | 
-| NCO1 | [Sequencer and Bunch Control](../Sequencer-and-Bunch-Control) | Fixed frequency NCO output. Select this for programmable fixed frequency excitation on this bunch. | 
-| NCO2 | [Sequencer and Bunch Control](../Sequencer-and-Bunch-Control) | Alternate fixed frequency NCO output. Select this for programmable fixed frequency excitation on this bunch. | 
-| SEQ | [Sequencer and Bunch Control](../Sequencer-and-Bunch-Control) | Swept NCO output. Select this for swept frequency excitation under sequencer control. Note that this source will be zero when the sequencer is inactive. | 
-| PLL | [Tune PLL](../Tune-PLL) | Tune PLL output. Select this for the tune PLL NCO. | 
+| FIR | [Bunch by Bunch FIR](Bunch-by-Bunch-FIR) | Bunch by bunch FIR output. Select this for normal feedback on this bunch. | 
+| NCO1 | [Sequencer and Bunch Control](Sequencer-and-Bunch-Control) | Fixed frequency NCO output. Select this for programmable fixed frequency excitation on this bunch. | 
+| NCO2 | [Sequencer and Bunch Control](Sequencer-and-Bunch-Control) | Alternate fixed frequency NCO output. Select this for programmable fixed frequency excitation on this bunch. | 
+| SEQ | [Sequencer and Bunch Control](Sequencer-and-Bunch-Control) | Swept NCO output. Select this for swept frequency excitation under sequencer control. Note that this source will be zero when the sequencer is inactive. | 
+| PLL | [Tune PLL](Tune-PLL) | Tune PLL output. Select this for the tune PLL NCO. | 
 
 For each of these sources we have the following PVs together with a link to a more detailed control screen for the source (each PV is prefixed `$(device):$(axis):$(source)` where `$(source)` is one of the names above):
 
@@ -25,7 +25,7 @@ For each of these sources we have the following PVs together with a link to a mo
 | Name | PV | Description | 
 |  --- |  --- |  --- | 
 |  | `:STATUS` | Shows summary of bunch enable and gain settings. | 
-| Gains |  | Links to [Bank Source Gain Control](../Bunch-Source-Gain-Control) where the individual bunch gains can be configured. | 
+| Gains |  | Links to [Bank Source Gain Control](Bunch-Source-Gain-Control) where the individual bunch gains can be configured. | 
 | On | `:SET_ENABLE_S` | Enables this source for all bunches selected by the bunch selector. | 
 | Off | `:SET_DISABLE_S` | Disables this source for all bunches selected by the bunch selector. | 
 |  | `:ENABLE_S` | Shows a concise view of which bunches are enabled. | 
@@ -47,7 +47,7 @@ We have a summary field, a link to a screen, and an action at the bottom:
 | Name | PV | Description | 
 |  --- |  --- |  --- | 
 | Status | `:BUN:n:STATUS` | Shows outline summary of all of the bunch configurations for this bank. | 
-| Extra |  | Links to [Legacy OUTWF View](../Legacy-OUTWF-View). | 
+| Extra |  | Links to [Legacy OUTWF View](Legacy-OUTWF-View). | 
 | Reset All Gains | `:BUN:n:RESET_GAINS_S` | Resets all gains for all sources for this bank to unity gain (0dB) when processed. It is a good idea to process this PV as a first step before setting up a configuration to ensure that all gains are in a known good state. | 
 
 # Select Bunches
