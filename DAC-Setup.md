@@ -8,7 +8,7 @@ This screen provides access to all controls for configuring a single channel of 
 |  --- |  --- |  --- | 
 | DAC Pre-Eemphasis Filter | `:DAC:FILTER_S` | This filter is applied to the generated bunch stream immediately before transmission to the DAC and can be used as a pre-emphasis filter to correct for amplifier artefacts. The valid range of taps is ±1, and the response of the filter should be adjusted to avoid overflow: this will be indicated by the DAC FIR overflow `PV:DAC:FIR_OVF`. | 
 
-On the left PVs controlling and monitoring the output stream.  See [Guide to MBF Signal Processing](Guide_to_MBF_Signal_Processing) for more details of the overflows.
+On the left PVs controlling and monitoring the output stream.  See [Guide to MBF Signal Processing](Guide-to-MBF-Signal-Processing) for more details of the overflows.
 
 
 
