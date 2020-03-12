@@ -22,7 +22,7 @@ These controls repeat what is shown in the Sources group on the [Bunch Bank Cont
 
 | Name | PV | Description | 
 |  --- |  --- |  --- | 
-| Absolute Bunch Gains (dB) | `:GAIN_DB` | This shows the absolute value of the selected gain as a gain in dB, computed as <img src="https://render.githubusercontent.com/render/math?math=20\log_%7B10%7D%7Cx%7C">  where x is the selected bunch gain. | 
+| Absolute Bunch Gains (dB) | `:GAIN_DB` | This shows the absolute value of the selected gain as a gain in dB, computed as ![f1] where ![f2] is the selected bunch gain. | 
 | Bunch Gains | `:GAIN_S` | This shows the gain for each bunch. This PV can be written to set the gains. | 
 |  | `:GAIN_SELECT_S` | This determines the value which will be written to the selected bunches when the "Set gain" button is pressed. | 
 | Set gain | `:SET_GAIN_S` | Updates the selected bunches with the gain set in `:GAIN_SELECT_S`. | 
@@ -32,3 +32,6 @@ These controls repeat what is shown in the Sources group on the [Bunch Bank Cont
 These are the same PVs as already documented in the [Select Bunches](Bunch-Bank-Control) section of [Bunch Bank Control](Bunch-Bank-Control).
 
 Similarly, the status PV `:BUN:n:s:STATUS` is a copy of the corresponding status shown on that page.
+
+[f1]: https://render.githubusercontent.com/render/math?math=20\log_{10}(x)
+[f2]: https://render.githubusercontent.com/render/math?math=x
